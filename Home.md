@@ -12,6 +12,10 @@
     <li><a href="https://github.com/Scriptbash/Wispar/wiki/Installation#android">Android</a></li>
     <li><a href="https://github.com/Scriptbash/Wispar/wiki/Installation#ios">iOS</a></li>
   </ol>   
+<li><a href="https://github.com/Scriptbash/Wispar/wiki/Documentation">Documentation<a/></li>
+  <ol>
+    <li><a href="https://github.com/Scriptbash/Wispar/wiki/Documentation#initial-app-setup">Initial app setup</a></li>
+  </ol>   
 
 
 </ol>
