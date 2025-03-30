@@ -11,7 +11,7 @@ For Android, three options are available to install the app.
 3) #### Sideloading the APK
    https://github.com/Scriptbash/Wispar/releases/latest
 
-   Note: You can use an app like [Obtainium](https://github.com/ImranR98/Obtainium) to automatically update the app using the Github releases
+   > **Note**: You can use an app like [Obtainium](https://github.com/ImranR98/Obtainium) to automatically update the app using the Github releases
 
 ### iOS
 1) #### Using the App Store
