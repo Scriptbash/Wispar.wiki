@@ -6,16 +6,8 @@
 
 
 #### Table of Contents  
-<ol>
-<li><a href="https://github.com/Scriptbash/Wispar/wiki/Installation">Installation</a></li>
-  <ol>
-    <li><a href="https://github.com/Scriptbash/Wispar/wiki/Installation#android">Android</a></li>
-    <li><a href="https://github.com/Scriptbash/Wispar/wiki/Installation#ios">iOS</a></li>
-  </ol>   
-<li><a href="https://github.com/Scriptbash/Wispar/wiki/Documentation">Documentation<a/></li>
-  <ol>
-    <li><a href="https://github.com/Scriptbash/Wispar/wiki/Documentation#initial-app-setup">Initial app setup</a></li>
-  </ol>   
-
-
-</ol>
+1. [Installation](https://github.com/Scriptbash/Wispar/wiki/Installation)  
+   1.1 [Android](https://github.com/Scriptbash/Wispar/wiki/Installation#android)  
+   1.2 [iOS](https://github.com/Scriptbash/Wispar/wiki/Installation#ios)
+2. [Documentation](https://github.com/Scriptbash/Wispar/wiki/Documentation)  
+   2.1 [Initial app setup](https://github.com/Scriptbash/Wispar/wiki/Documentation#initial-app-setup)  
