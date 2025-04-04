@@ -1,4 +1,3 @@
-### Initial app setup
 When you first open Wispar, you will be greeted with an introduction screen. The introduction will guide you through some basic settings of the app.
 
 <ol><li><h4>Selecting your organization<h4></li>
